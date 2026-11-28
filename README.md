@@ -12,6 +12,7 @@
 - [service-nextcloud](https://github.com/korsun009/service-nextcloud) — Форк Nextcloud Server с патчами облачных ссылок.
 - [service-rustdesk-api](https://github.com/korsun009/service-rustdesk-api) — Сервер API RustDesk с собственными доработками.
 - [service-rustdesk-api-web](https://github.com/korsun009/service-rustdesk-api-web) — Веб-панель для RustDesk API.
+- [tool-bedrock-server-manager](https://github.com/korsun009/tool-bedrock-server-manager) — Панель управления Minecraft Bedrock Dedicated Server.
 - [tool-browser-scripts](https://github.com/korsun009/tool-browser-scripts) — Букмарклеты и экспорт данных из браузера.
 - [tool-google-docs-local-opener](https://github.com/korsun009/tool-google-docs-local-opener) — Открытие ссылок Google Docs из Windows.
 - [vpn-3x-ui](https://github.com/korsun009/vpn-3x-ui) — Панель управления Xray с доработками PWA.
