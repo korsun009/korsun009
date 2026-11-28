@@ -8,7 +8,7 @@
 - [app-rclone-manager](https://github.com/korsun009/app-rclone-manager) — Форк графического менеджера rclone.
 - [app-samsung-reminder](https://github.com/korsun009/app-samsung-reminder) — Настольный клиент Samsung Reminder.
 - [app-synvaldi](https://github.com/korsun009/app-synvaldi) — Синхронизация рабочих пространств Vivaldi на Windows.
-- [codex-telegram-remote](https://github.com/korsun009/codex-telegram-remote) — Управление Codex через Telegram.
+- [bot-codex-remote](https://github.com/korsun009/bot-codex-remote) — Управление Codex через Telegram.
 - [service-nextcloud](https://github.com/korsun009/service-nextcloud) — Форк Nextcloud Server с патчами облачных ссылок.
 - [service-rustdesk-api](https://github.com/korsun009/service-rustdesk-api) — Сервер API RustDesk с собственными доработками.
 - [service-rustdesk-api-web](https://github.com/korsun009/service-rustdesk-api-web) — Веб-панель для RustDesk API.
