@@ -1,4 +1,4 @@
-# korsyn.<div>
+# korsyn.&lt;div&gt;
 
 ## Приложения / Windows
 
